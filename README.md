@@ -126,7 +126,7 @@ Explora a criação e composição de servidores MCP para conectar agentes LLM a
 | # | Projeto | O que demonstra |
 |---|---------|----------------|
 | 005 | [MCP do Zero: Servidor de Criptografia](disciplinas/03-mcps/projects/005-mcps-do-zero-z/README.md) | Servidor MCP construído do zero com o `@modelcontextprotocol/sdk` que expõe criptografia AES-256-CBC (chave derivada por scrypt) como Tools (`encrypt_message`/`decrypt_message`), Resource (`encryption://info`) e Prompt — schemas Zod tipados, transporte Stdio e testes de integração com `Client` MCP real |
-| 006 | [Sua API Legada como MCP](disciplinas/03-mcps/projects/06-your-legacy-api-as-mcp/README.md) | Padrão *legacy API as MCP*: uma camada MCP fina envolve uma API REST legada (Fastify + MongoDB) e expõe o CRUD de clientes como Tools (list/get/create/update/delete), Resource (`customers://api-info`) e Prompt — separação em camadas DDD, `CustomerHttpClient` falando HTTP com a API e testes de integração via `Client` MCP real |
+| 006 | [Sua API Legada como MCP](disciplinas/03-mcps/projects/006-your-legacy-api-as-mcp/README.md) | Padrão *legacy API as MCP*: uma camada MCP fina envolve uma API REST legada (Fastify + MongoDB) e expõe o CRUD de clientes como Tools (list/get/create/update/delete), Resource (`customers://api-info`) e Prompt — separação em camadas DDD, `CustomerHttpClient` falando HTTP com a API e testes de integração via `Client` MCP real |
 
 ---
 
