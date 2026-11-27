@@ -13,7 +13,7 @@
 |---|-----------|---------|
 | 01 | [Fundamentos de IA e LLMs](#01--fundamentos-de-ia-e-llms) | 14 exemplos |
 | 02 | [APIs de IA Generativa e Prompt Engineering](#02--apis-de-ia-generativa-e-prompt-engineering) | 7 projetos |
-| 03 | [Model Context Protocol (MCPs)](#03--model-context-protocol-mcps) | 7 projetos |
+| 03 | [Model Context Protocol (MCPs)](#03--model-context-protocol-mcps) | 7 projetos + 2 em TO-DO |
 | 04 | [Criação de Agentes](#04--criação-de-agentes) | 7 projetos |
 | 05 | [Ferramentas de IA para UX & UI](#05--ferramentas-de-ia-para-ux--ui) | 5 projetos |
 | 06 | [AI-Ops e Engenharia Agêntica](#06--ai-ops-e-engenharia-agêntica) | 13 projetos |
@@ -133,6 +133,8 @@ Explora a criação e composição de servidores MCP para conectar agentes LLM a
 | # | Projeto | O que demonstra |
 |---|---------|----------------|
 | 007 | [Segurança de API: Autenticação, RBAC e Rate Limiting para MCP](disciplinas/03-mcps/projects/007-api-security-auth-rate-limiting-z/README.md) | A API legada de clientes ganha JWT para pessoas, *service token* para processos, RBAC `admin`/`member` e rate limit por token; o servidor MCP passa a se autenticar via `SERVICE_TOKEN` e traduz 401/403/429 em erros de domínio que o agente recebe como `isError` |
+| 008 | ⏳ TO-DO — [Publicando MCPs em npm privado](disciplinas/03-mcps/projects/008-publishing-mcps-private-npm/TODO.md) | Aula ainda não assistida; código do gabarito versionado |
+| 009 | ⏳ TO-DO — [Usando MCP com LangChain](disciplinas/03-mcps/projects/009-using-mcp-with-langchain/TODO.md) | Aula ainda não assistida; código do gabarito versionado |
 
 ---
 

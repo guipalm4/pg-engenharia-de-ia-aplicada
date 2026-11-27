@@ -62,7 +62,7 @@ A 10 é conceitual (20 aulas, sem Missão nem entrega). Aulas concluídas; as du
 Cada disciplina com fluxo próprio tem o seu `WORKFLOW.md` dentro da pasta dela; mantenha a seção
 "Estado atual" atualizada.
 
-Disciplinas 01–06 estão concluídas (a 03 foi retomada em 11/2026 para fechar os projetos 007–009).
+Disciplinas 01–06 estão concluídas (a 03 foi retomada em 11/2026: 007 fechado; **008 e 009 em TO-DO**, aulas não assistidas, com `TODO.md` na pasta).
 A **07 está pausada** no M4, e o estado dela está em
 [`disciplinas/07-.../WORKFLOW.md`](./disciplinas/07-ferramentas-de-IA-para-gestao-de-projetos/WORKFLOW.md).
 A **08 está pausada** com as aulas concluídas e nenhuma Missão feita; o estado está em
