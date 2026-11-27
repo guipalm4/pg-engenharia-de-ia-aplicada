@@ -56,8 +56,9 @@ estudos.
 
 **O estado está em
 [`disciplinas/10-seguranca-governanca-ia/WORKFLOW.md`](./disciplinas/10-seguranca-governanca-ia/WORKFLOW.md).**
-A 10 é conceitual (20 aulas, sem Missão nem entrega): o WORKFLOW é uma lista de aulas e aponta o
-único projeto opcional (notebook de prompt injection). Não crie estrutura de entrega para ela.
+A 10 é conceitual (20 aulas, sem Missão nem entrega). Aulas concluídas; as duas práticas opcionais
+(`001-prompt-injection-demo` e `002-estudo-de-caso-triagem`) têm pasta pronta com `material/` e um
+`PRATICA.md` de roteiro. Não crie outras: o material não sustenta mais práticas.
 Cada disciplina com fluxo próprio tem o seu `WORKFLOW.md` dentro da pasta dela; mantenha a seção
 "Estado atual" atualizada.
 
