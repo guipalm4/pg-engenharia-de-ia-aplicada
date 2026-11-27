@@ -13,7 +13,7 @@
 |---|-----------|---------|
 | 01 | [Fundamentos de IA e LLMs](#01--fundamentos-de-ia-e-llms) | 14 exemplos |
 | 02 | [APIs de IA Generativa e Prompt Engineering](#02--apis-de-ia-generativa-e-prompt-engineering) | 7 projetos |
-| 03 | [Model Context Protocol (MCPs)](#03--model-context-protocol-mcps) | 6 projetos |
+| 03 | [Model Context Protocol (MCPs)](#03--model-context-protocol-mcps) | 7 projetos |
 | 04 | [Criação de Agentes](#04--criação-de-agentes) | 7 projetos |
 | 05 | [Ferramentas de IA para UX & UI](#05--ferramentas-de-ia-para-ux--ui) | 5 projetos |
 | 06 | [AI-Ops e Engenharia Agêntica](#06--ai-ops-e-engenharia-agêntica) | 13 projetos |
@@ -127,6 +127,12 @@ Explora a criação e composição de servidores MCP para conectar agentes LLM a
 |---|---------|----------------|
 | 005 | [MCP do Zero: Servidor de Criptografia](disciplinas/03-mcps/projects/005-mcps-do-zero-z/README.md) | Servidor MCP construído do zero com o `@modelcontextprotocol/sdk` que expõe criptografia AES-256-CBC (chave derivada por scrypt) como Tools (`encrypt_message`/`decrypt_message`), Resource (`encryption://info`) e Prompt — schemas Zod tipados, transporte Stdio e testes de integração com `Client` MCP real |
 | 006 | [Sua API Legada como MCP](disciplinas/03-mcps/projects/006-your-legacy-api-as-mcp/README.md) | Padrão *legacy API as MCP*: uma camada MCP fina envolve uma API REST legada (Fastify + MongoDB) e expõe o CRUD de clientes como Tools (list/get/create/update/delete), Resource (`customers://api-info`) e Prompt — separação em camadas DDD, `CustomerHttpClient` falando HTTP com a API e testes de integração via `Client` MCP real |
+
+### Segurança e Distribuição de Servidores MCP
+
+| # | Projeto | O que demonstra |
+|---|---------|----------------|
+| 007 | [Segurança de API: Autenticação, RBAC e Rate Limiting para MCP](disciplinas/03-mcps/projects/007-api-security-auth-rate-limiting-z/README.md) | A API legada de clientes ganha JWT para pessoas, *service token* para processos, RBAC `admin`/`member` e rate limit por token; o servidor MCP passa a se autenticar via `SERVICE_TOKEN` e traduz 401/403/429 em erros de domínio que o agente recebe como `isError` |
 
 ---
 
