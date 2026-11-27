@@ -14,6 +14,10 @@ Guia de retomada. Se você voltou depois de um tempo, leia daqui.
 > `OPENROUTER_API_KEY` em `~/.config/zsh/secrets.zsh` (só a partir do M2) e abrir
 > `projects/001-fundamentos-ai-first/entrega/README.md`. Branch: `main`.
 > _Atualize estas linhas ao terminar cada módulo._
+>
+> **Exercício fora da `main`:** a branch `exercicio/08-anotai` (15/10/2026, também no remoto) tem as
+> Missões 002–005 resolvidas sobre o caso Anotaí, com a avaliação do exercício. Fica fora da `main`
+> de propósito, como referência; não é a entrega.
 
 ### Enquanto só acompanha as aulas
 

@@ -52,17 +52,24 @@ estudos.
 | `/readme-index` | Reconstrói o índice raiz do zero |
 | `/nova-aula-aiops` | ⚠️ Congelado — específico da disciplina 06, encerrada |
 
-## Disciplina ativa: `09-processamento-de-dados-e-fine-tuning-de-modelos`
+## Disciplina ativa: `10-seguranca-governanca-ia`
 
-**O ciclo de trabalho está em
-[`disciplinas/09-processamento-de-dados-e-fine-tuning-de-modelos/WORKFLOW.md`](./disciplinas/09-processamento-de-dados-e-fine-tuning-de-modelos/WORKFLOW.md).
-Leia-o antes de operar a 09.** Mantenha a seção "Estado atual" dele atualizada ao fim de cada
-módulo. Cada disciplina com fluxo próprio tem o seu `WORKFLOW.md` dentro da pasta dela.
+**O estado está em
+[`disciplinas/10-seguranca-governanca-ia/WORKFLOW.md`](./disciplinas/10-seguranca-governanca-ia/WORKFLOW.md).**
+A 10 é conceitual (20 aulas, sem Missão nem entrega): o WORKFLOW é uma lista de aulas e aponta o
+único projeto opcional (notebook de prompt injection). Não crie estrutura de entrega para ela.
+Cada disciplina com fluxo próprio tem o seu `WORKFLOW.md` dentro da pasta dela; mantenha a seção
+"Estado atual" atualizada.
 
-Disciplinas 01–06 estão concluídas. A **07 está pausada** no M4, e o estado dela está em
+Disciplinas 01–06 estão concluídas (a 03 foi retomada em 11/2026 para fechar os projetos 007–009).
+A **07 está pausada** no M4, e o estado dela está em
 [`disciplinas/07-.../WORKFLOW.md`](./disciplinas/07-ferramentas-de-IA-para-gestao-de-projetos/WORKFLOW.md).
 A **08 está pausada** com as aulas concluídas e nenhuma Missão feita; o estado está em
 [`disciplinas/08-.../WORKFLOW.md`](./disciplinas/08-arquitetura-de-sistemas-com-IA/WORKFLOW.md).
+A **09 foi encerrada só com as aulas**, práticas puladas por tempo; o estado está em
+[`disciplinas/09-.../WORKFLOW.md`](./disciplinas/09-processamento-de-dados-e-fine-tuning-de-modelos/WORKFLOW.md).
+
+## Disciplina 09 (encerrada sem práticas): `09-processamento-de-dados-e-fine-tuning-de-modelos`
 
 A 09 tem 6 módulos, com a mesma mecânica da 08 (Missão, Passos, seção *Entrega* sem rubrica, caso
 real próprio, entrega em JavaScript), mas cada enunciado autoriza uma saída de custo baixo:

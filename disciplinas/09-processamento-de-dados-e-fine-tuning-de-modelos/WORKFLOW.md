@@ -4,12 +4,13 @@ Guia de retomada. Se você voltou depois de um tempo, leia daqui.
 
 ## Estado atual
 
-> **Início em 14/10/2026.** Caso escolhido: o extrator de despesas do Anotaí, em
-> [`CASO.md`](./CASO.md). Nenhum módulo começou e nenhuma pasta de projeto existe ainda.
+> ⏹️ **Encerrada só com as aulas; práticas puladas por falta de tempo na pós** (registrado em
+> 27/11/2026). Nenhum módulo começou e nenhuma pasta de projeto existe. A disciplina ativa passou a
+> ser a 10.
 >
-> **Próximo passo: o M1**, depois das aulas dele: `/ft-novo-modulo 001` cria
-> `projects/001-decision-framework`. Branch: `main`.
-> _Atualize estas linhas ao terminar cada módulo._
+> **Se um dia retomar:** o caso continua em [`CASO.md`](./CASO.md) (extrator de despesas do Anotaí)
+> e o primeiro passo é `/ft-novo-modulo 001`, que cria `projects/001-decision-framework`. A trilha
+> mínima abaixo continua valendo.
 
 ## A lição da 08
 
