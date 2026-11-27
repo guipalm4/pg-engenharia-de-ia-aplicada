@@ -9,10 +9,10 @@ Guia de retomada. Se você voltou depois de um tempo, leia daqui.
 > [`guipalm4/ai-researcher`](https://github.com/guipalm4/ai-researcher), clonado em
 > `~/Dev/Projects/Personal/unipds/ai-researcher`.
 >
-> **Ponto de partida:** o seed equivale à Unidade 1 pronta em código (`capstone:check` 3/11). O
-> GCP ainda não existe na sua conta.
+> **Ponto de partida:** o seed equivale à Unidade 1 pronta em código. Terreno montado em
+> 27/11/2026 (seção abaixo): build, testes e stack local verdes. O GCP ainda não existe na sua conta.
 >
-> **Próximo passo:** Unidade 1, só a aula 1.6 (fundação GCP na sua conta), seguindo as regras abaixo.
+> **Próximo passo:** os três logins (seção *Terreno*), depois a aula 1.6 (`git aula 1.6`).
 > _Atualize esta seção e a tabela de aulas ao terminar cada aula._
 
 ## O repositório do projeto
@@ -37,15 +37,44 @@ Rodam no Claude Code, na raiz do `ai-researcher`, exceto onde o arquivo indica o
    do do professor a ponto de os prompts seguintes não encaixarem, alcance pela tag:
    `git fetch capstone --tags && git merge v<N>`. Os conflitos esperados são só as duas correções
    do `starter`. Siga dali sem refazer o que ficou para trás e registre a aula como "alcançada".
-2. **Custo sob controle.** O Cloud SQL custa uns US$ 10–15 por mês enquanto existir; Vertex AI e
-   Serper cobram por chamada. Antes de criar o Cloud SQL na 1.6, crie um alerta de orçamento no
-   GCP (US$ 20). Se a disciplina parar, faça a 5.3 (desligar o ambiente) na mesma semana.
+2. **Custo coberto pelo crédito.** US$ 100 de GCP do GitHub Student Pack. O Cloud SQL (~US$ 10–15
+   por mês) é o único custo fixo; Vertex AI e Serper cobram por chamada. Ao terminar, ou se a
+   disciplina parar, faça a 5.3 (desligar o ambiente) para não queimar o crédito.
 3. **O WIF fica preso ao nome do repositório.** Ao seguir o `infra/README.md`, o
    `attribute.repository` é `guipalm4/ai-researcher`, não o do professor. Renomear o repo depois
    disso quebra o deploy.
 
 O CI fica vermelho a cada push até a 1.6 e a 1.7 configurarem o GCP e as variáveis do GitHub
 Actions. Não é bug.
+
+## Terreno (máquina), montado em 27/11/2026
+
+| O quê | Como ficou |
+|---|---|
+| `gcloud` 594, componente `cloud-sql-proxy`, `firebase` 15, `psql` (libpq) | Homebrew. `psql` e componentes do gcloud entraram no `path.zsh` dos dotfiles |
+| Node | `24.22.3` fixo no `ai-researcher` por `.tool-versions` **local** (em `.git/info/exclude`): o Angular CLI exige ≥ 24.15 e o CI usa sempre o 24 mais novo |
+| Linha de base | `pnpm install`, `pnpm build`, `pnpm test` e `pnpm lint` verdes; `docker compose up -d --build --wait` sobe Postgres+pgvector, API e web; `/api/health` → `database: ok` |
+| Prompts | `git aula 2.1` (alias local do git) mostra os prompts da aula direto do remoto `capstone`; sem argumento válido, lista as aulas que têm prompts |
+| GitHub Actions | Ligado, mas o `deploy.yml` só é registrado no primeiro push (aula 1.7); até lá o item 2 do `capstone:check` dá 404 |
+
+**Falta só o que é interativo e seu** (no terminal, fora do Claude Code):
+
+```bash
+gcloud auth login
+gcloud auth application-default login   # a que todo mundo esquece: "could not find default credentials"
+firebase login
+```
+
+`pnpm capstone:check --url http://localhost:3000` dá 1/3 localmente: o item 1 exige HTTPS público
+e o 2 exige o workflow registrado. Contra a URL do Cloud Run, depois da 1.7, chega a 3/3.
+
+### Hábito por aula
+
+1. `git aula X.Y` e ler os prompts **antes** de colar no Claude Code, na raiz do `ai-researcher`.
+2. Ao fim da aula, `pnpm test` e um commit seu (os prompts às vezes já commitam).
+3. Ao fim de cada unidade: `git tag eu-v<N>` e `git diff v<N> eu-v<N> --stat` para ver o quanto se
+   afastou do professor. Se o diff assustar, aplique a regra 1.
+4. Marcar a aula na tabela abaixo e atualizar o *Estado atual*.
 
 ## Aulas
 
