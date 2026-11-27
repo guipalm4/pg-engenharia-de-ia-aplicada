@@ -52,15 +52,29 @@ estudos.
 | `/readme-index` | Reconstrói o índice raiz do zero |
 | `/nova-aula-aiops` | ⚠️ Congelado — específico da disciplina 06, encerrada |
 
-## Disciplina ativa: `10-seguranca-governanca-ia`
+## Disciplina ativa: `11-projeto-integrador-capstone`
 
 **O estado está em
-[`disciplinas/10-seguranca-governanca-ia/WORKFLOW.md`](./disciplinas/10-seguranca-governanca-ia/WORKFLOW.md).**
-A 10 é conceitual (20 aulas, sem Missão nem entrega). Aulas concluídas; as duas práticas opcionais
-(`001-prompt-injection-demo` e `002-estudo-de-caso-triagem`) têm pasta pronta com `material/` e um
-`PRATICA.md` de roteiro. Não crie outras: o material não sustenta mais práticas.
+[`disciplinas/11-projeto-integrador-capstone/WORKFLOW.md`](./disciplinas/11-projeto-integrador-capstone/WORKFLOW.md).
+Leia-o antes de operar a 11.** É a exceção ao padrão `projects/NNN-slug`:
+
+- **O código não mora aqui.** Está em `guipalm4/ai-researcher` (clone em
+  `~/Dev/Projects/Personal/unipds/ai-researcher`), fork renomeado do seed do professor. CI, WIF e
+  Firebase são presos ao repositório; não copie código para cá nem use submódulo.
+- **Aqui ficam só o `WORKFLOW.md`** (estado, tabela de aulas, regras de custo e de alcance) e a
+  linha no índice raiz. Sem `/finaliza-projeto`: o README do projeto é escrito no próprio
+  `ai-researcher`, na aula 5.3.
+- **Remotos do `ai-researcher`:** `origin` é o seu; `capstone` (projeto completo, tags `v1`…`v6`)
+  e `upstream` (seed) têm push desativado. Alcançar o professor é `git merge v<N>`.
+- **Custo real no GCP** (Cloud SQL fixo, Vertex AI e Serper por chamada). Nunca crie recurso de
+  nuvem sem confirmação explícita do usuário.
+
 Cada disciplina com fluxo próprio tem o seu `WORKFLOW.md` dentro da pasta dela; mantenha a seção
 "Estado atual" atualizada.
+
+A **10 está com as aulas concluídas**; as duas práticas opcionais (`001-prompt-injection-demo` e
+`002-estudo-de-caso-triagem`) têm pasta pronta com `material/` e `PRATICA.md`. O estado está em
+[`disciplinas/10-.../WORKFLOW.md`](./disciplinas/10-seguranca-governanca-ia/WORKFLOW.md).
 
 Disciplinas 01–06 estão concluídas (a 03 foi retomada em 11/2026: 007 fechado; **008 e 009 em TO-DO**, aulas não assistidas, com `TODO.md` na pasta).
 A **07 está pausada** no M4, e o estado dela está em

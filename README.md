@@ -18,6 +18,7 @@
 | 05 | [Ferramentas de IA para UX & UI](#05--ferramentas-de-ia-para-ux--ui) | 5 projetos |
 | 06 | [AI-Ops e Engenharia Agêntica](#06--ai-ops-e-engenharia-agêntica) | 13 projetos |
 | 07 | [Ferramentas de IA para Gestão de Projetos](#07--ferramentas-de-ia-para-gestão-de-projetos) | 4 projetos |
+| 11 | [Projeto Integrador: Capstone AI Researcher](#11--projeto-integrador-capstone-ai-researcher) | 1 projeto, em andamento (repositório próprio) |
 
 ---
 
@@ -219,6 +220,16 @@ Trilha de *system prompts* para gestão de projetos, percorrendo um caso único 
 | 002 | [Priorização de Backlog com IA](disciplinas/07-ferramentas-de-IA-para-gestao-de-projetos/projects/002-priorizacao-de-backlog/README.md) | Pontua o backlog do RouteWise em RICE e WSJF na mesma passada — alcance e evidência de um lado, custo de adiar dividido pelo tamanho do trabalho do outro — reconcilia os dois num ranking com desempate por Cost of Delay, e fecha com Flags que apontam onde a ordem não é acionável: Confidence abaixo de 70%, dependência técnica não resolvida e item que depende de trabalho ausente do backlog |
 | 003 | [Cronograma e Capacidade com IA](disciplinas/07-ferramentas-de-IA-para-gestao-de-projetos/projects/003-cronograma-e-capacidade/README.md) | Converte o backlog priorizado do RouteWise em cronograma de 6 sprints sob capacidade real a 65% — 22 SP por sprint, 18 na que absorve os feriados — inferindo dependências implícitas a partir de componente técnico compartilhado (gateway, pipeline, fornecedor, pessoa-chave), separando a cadeia que define a data final da que sustenta o OKR, e respondendo a três simulações what-if sobre o plano gerado com opções e trade-offs explícitos em vez de um único plano revisado |
 | 004 | [Estimativas e Previsões Probabilísticas com IA](disciplinas/07-ferramentas-de-IA-para-gestao-de-projetos/projects/004-estimativas-e-previsoes/README.md) | Troca a data única do MVP do RouteWise por um intervalo de confiança: estimativas de três pontos com o Pessimista ancorado em risco técnico, PERT e variância por história com as de maior incerteza ligadas a uma ação de redução, e um script Monte Carlo que modela a espera pelo hardware como segunda trilha e gera P50/P85/P95 para comparar com o cronograma do módulo 003 |
+
+---
+
+## 11 · Projeto Integrador: Capstone AI Researcher
+
+Projeto integrador que junta os conceitos da pós num único sistema em produção: um pesquisador de IA que responde perguntas sobre demonstrações financeiras da CVM com RAG corretivo em LangGraph (pgvector, fallback para busca web, citação obrigatória e guardrail), servidor MCP, frontend com streaming, observabilidade com Langfuse e deploy no GCP. Por depender de CI/CD e infraestrutura presos ao repositório, o código vive num repositório próprio; o andamento aula a aula está no [`WORKFLOW.md`](disciplinas/11-projeto-integrador-capstone/WORKFLOW.md) da disciplina.
+
+| # | Projeto | O que demonstra |
+|---|---------|----------------|
+| — | ⏳ [AI Researcher](https://github.com/guipalm4/ai-researcher) (em andamento) | Monorepo pnpm/Turborepo com API Fastify, web Angular e corpus CVM, construído aula a aula a partir do seed do professor |
 
 ---
 
