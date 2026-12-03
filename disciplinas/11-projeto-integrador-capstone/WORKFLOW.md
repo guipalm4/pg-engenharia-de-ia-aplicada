@@ -12,7 +12,8 @@ Guia de retomada. Se você voltou depois de um tempo, leia daqui.
 > **Ponto de partida:** o seed equivale à Unidade 1 pronta em código. Terreno montado em
 > 27/11/2026 (seção abaixo): build, testes e stack local verdes. O GCP ainda não existe na sua conta.
 >
-> **Próximo passo:** os três logins (seção *Terreno*), depois a aula 1.6 (`git aula 1.6`).
+> **Próximo passo:** os três logins e a aba Actions (seção *Terreno*), depois a aula 1.6
+> (`git aula 1.6`).
 > _Atualize esta seção e a tabela de aulas ao terminar cada aula._
 
 ## O repositório do projeto
@@ -23,7 +24,8 @@ Guia de retomada. Se você voltou depois de um tempo, leia daqui.
 | `capstone` | `unipds-engenharia-de-ia-aplicada/capstone-project-ai-researcher` | Projeto completo do professor. Tags `v1`…`v6`, uma por bloco. Push desativado |
 | `upstream` | `unipds-engenharia-de-ia-aplicada/ai-researcher-seed` | Seed original. Push desativado |
 
-O seed não é um fork do GitHub: é o histórico do repositório completo cortado no branch `starter`,
+O `ai-researcher` é um fork do seed no GitHub. O seed, por sua vez, não é fork do projeto completo:
+é o histórico dele cortado no branch `starter`,
 que é a `v1` mais duas correções (project id sem valor fixo e coleta tolerante da CVM).
 
 Prompts de cada aula:
@@ -44,7 +46,7 @@ Rodam no Claude Code, na raiz do `ai-researcher`, exceto onde o arquivo indica o
    `attribute.repository` é `guipalm4/ai-researcher`, não o do professor. Renomear o repo depois
    disso quebra o deploy.
 
-O CI fica vermelho a cada push até a 1.6 e a 1.7 configurarem o GCP e as variáveis do GitHub
+Com os workflows habilitados (seção *Terreno*), o CI fica vermelho a cada push até a 1.6 e a 1.7 configurarem o GCP e as variáveis do GitHub
 Actions. Não é bug.
 
 ## Terreno (máquina), montado em 27/11/2026
@@ -55,7 +57,8 @@ Actions. Não é bug.
 | Node | `24.22.3` fixo no `ai-researcher` por `.tool-versions` **local** (em `.git/info/exclude`): o Angular CLI exige ≥ 24.15 e o CI usa sempre o 24 mais novo |
 | Linha de base | `pnpm install`, `pnpm build`, `pnpm test` e `pnpm lint` verdes; `docker compose up -d --build --wait` sobe Postgres+pgvector, API e web; `/api/health` → `database: ok` |
 | Prompts | `git aula 2.1` (alias local do git) mostra os prompts da aula direto do remoto `capstone`; sem argumento válido, lista as aulas que têm prompts |
-| GitHub Actions | Ligado, mas o `deploy.yml` só é registrado no primeiro push (aula 1.7); até lá o item 2 do `capstone:check` dá 404 |
+| `gh` | Padrão da pasta é `guipalm4/ai-researcher` (`gh repo set-default`). Antes era o seed do professor, e os `gh variable set` da 1.6 iriam para lá. Conferir com `gh repo set-default --view` |
+| GitHub Actions | **Pendente.** O repositório é um fork, e o GitHub costuma deixar os workflows de forks desativados até a autorização do dono. Em 03/12/2026 havia 0 workflows registrados; enquanto for assim, o item 2 do `capstone:check` dá 404 |
 
 **Falta só o que é interativo e seu** (no terminal, fora do Claude Code):
 
@@ -64,6 +67,10 @@ gcloud auth login
 gcloud auth application-default login   # a que todo mundo esquece: "could not find default credentials"
 firebase login
 ```
+
+E, no navegador, antes do primeiro push: abrir a
+[aba Actions](https://github.com/guipalm4/ai-researcher/actions) e habilitar os workflows, se o aviso
+aparecer. Sem isso, o push da 1.7 pode não disparar o deploy.
 
 `pnpm capstone:check --url http://localhost:3000` dá 1/3 localmente: o item 1 exige HTTPS público
 e o 2 exige o workflow registrado. Contra a URL do Cloud Run, depois da 1.7, chega a 3/3.
